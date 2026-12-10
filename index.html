@@ -16,6 +16,9 @@
   .lang { display:flex; gap:6px; }
   .lang button { background:rgba(255,255,255,.1); border:1px solid rgba(255,255,255,.3); color:#fff8f0; padding:7px 12px; border-radius:14px; cursor:pointer; font-size:13px; }
   .lang button.active { background:#c8a2c8; color:#1a1a2e; font-weight:700; }
+  .topright { display:flex; flex-direction:column; align-items:flex-end; gap:6px; }
+  .logo { height:56px; border-radius:10px; }
+  .music-btn { background:rgba(255,255,255,.1); border:1px solid rgba(255,255,255,.3); color:#fff8f0; padding:8px 14px; border-radius:14px; cursor:pointer; font-size:14px; margin-left:8px; }
   h1 { color:#c8a2c8; font-size:2rem; margin:16px 0 2px; text-align:center; text-shadow:0 0 20px rgba(200,162,200,.5); }
   .tagline { opacity:.85; text-align:center; margin-bottom:20px; }
   .start { background:#b026ff; color:#fff; font-size:1.35rem; font-weight:800; text-decoration:none; padding:18px 52px; border-radius:40px; box-shadow:0 6px 24px rgba(176,38,255,.5); margin:6px 0 24px; }
@@ -32,30 +35,39 @@
 <div class="topbar">
   <div>
     <button class="menu-btn" id="menuBtn">☰</button>
+    <button class="music-btn" id="musicBtn">🔇 Music Off</button>
     <nav class="menu" id="menu">
-      <a href="index.html">🏠 <span data-en="Rihoko’s House" data-jp="リホコの家">Rihoko’s House</span></a>
-      <a href="play.html">⌨️ <span data-en="Keyboard Settings" data-jp="キーボード設定">Keyboard Settings</span></a>
-      <a href="maps.html">🗺️ <span data-en="World Maps" data-jp="ワールドマップ">World Maps</span></a>
-      <a href="shop.html">🍬 <span data-en="Gummy Shop" data-jp="グミショップ">Gummy Shop</span></a>
-      <a href="characters.html">🎭 <span data-en="Characters" data-jp="キャラクター">Characters</span></a>
+      <a href="index.html">🏠 <span data-en="Rihoko’s House" data-jp="リホコの家" data-fr="Maison de Rihoko">Rihoko’s House</span></a>
+      <a href="play.html">⌨️ <span data-en="Keyboard Settings" data-jp="キーボード設定" data-fr="Réglages du clavier">Keyboard Settings</span></a>
+      <a href="maps.html">🗺️ <span data-en="World Maps" data-jp="ワールドマップ" data-fr="Cartes du monde">World Maps</span></a>
+      <a href="studios.html">🎵 <span data-en="Studios" data-jp="スタジオ" data-fr="Studios">Studios</span></a>
+      <a href="guide.html">📖 <span data-en="Guide" data-jp="ガイド" data-fr="Guide">Guide</span></a>
+      <a href="shop.html">🍬 <span data-en="Gummy Shop" data-jp="グミショップ" data-fr="Boutique Gummy">Gummy Shop</span></a>
+      <a href="characters.html">🎭 <span data-en="Characters" data-jp="キャラクター" data-fr="Personnages">Characters</span></a>
     </nav>
   </div>
-  <div class="lang">
-    <button id="langEn" class="active">EN</button>
-    <button id="langJp">日本語</button>
+  <div class="topright">
+    <img class="logo" src="logo.png" alt="The Rihoko Piano Game logo">
+    <div class="lang">
+      <button id="langEn" class="active">EN</button>
+      <button id="langJp">日本語</button>
+      <button id="langFr">FR</button>
+    </div>
   </div>
 </div>
 
 <h1>The Rihoko Piano Game</h1>
-<p class="tagline" data-en="A piano adventure in the Piano Kingdom" data-jp="ピアノ王国のピアノアドベンチャー">A piano adventure in the Piano Kingdom</p>
+<p class="tagline" data-en="A piano adventure in the Piano Kingdom" data-jp="ピアノ王国のピアノアドベンチャー" data-fr="Une aventure au piano dans le Royaume du Piano">A piano adventure in the Piano Kingdom</p>
 
-<a class="start" href="play.html" data-en="Start Playing" data-jp="プレイ開始">Start Playing</a>
+<a class="start" href="play.html" data-en="Start Playing" data-jp="プレイ開始" data-fr="Commencer à jouer">Start Playing</a>
 
 <div class="grid">
-  <a class="card" href="play.html"><span class="emoji">⌨️</span><span class="label" data-en="Keyboard Settings" data-jp="キーボード設定">Keyboard Settings</span></a>
+  <a class="card" href="play.html"><span class="emoji">⌨️</span><span class="label" data-en="Keyboard Settings" data-jp="キーボード設定" data-fr="Réglages du clavier">Keyboard Settings</span></a>
   <a class="card" href="maps.html"><span class="emoji">🗺️</span><span class="label" data-en="World Maps" data-jp="ワールドマップ">World Maps</span></a>
-  <a class="card" href="shop.html"><span class="emoji">🍬</span><span class="label" data-en="Gummy Shop" data-jp="グミショップ">Gummy Shop</span></a>
-  <a class="card" href="characters.html"><span class="emoji">🎭</span><span class="label" data-en="Characters" data-jp="キャラクター">Characters</span></a>
+  <a class="card" href="shop.html"><span class="emoji">🍬</span><span class="label" data-en="Gummy Shop" data-jp="グミショップ" data-fr="Boutique Gummy">Gummy Shop</span></a>
+  <a class="card" href="characters.html"><span class="emoji">🎭</span><span class="label" data-en="Characters" data-jp="キャラクター" data-fr="Personnages">Characters</span></a>
+  <a class="card" href="studios.html"><span class="emoji">🎵</span><span class="label" data-en="Studios" data-jp="スタジオ" data-fr="Studios">Studios</span></a>
+  <a class="card" href="guide.html"><span class="emoji">📖</span><span class="label" data-en="Guide" data-jp="ガイド" data-fr="Guide">Guide</span></a>
 </div>
 
 <div class="support">
@@ -75,13 +87,24 @@ document.addEventListener('click', e => {
 });
 function setLang(lang) {
   document.querySelectorAll('[data-en]').forEach(el => {
-    el.textContent = lang === 'jp' ? el.dataset.jp : el.dataset.en;
+    el.textContent = lang === 'jp' ? el.dataset.jp : (lang === 'fr' ? el.dataset.fr : el.dataset.en);
   });
   document.getElementById('langEn').classList.toggle('active', lang === 'en');
   document.getElementById('langJp').classList.toggle('active', lang === 'jp');
+  document.getElementById('langFr').classList.toggle('active', lang === 'fr');
 }
 document.getElementById('langEn').addEventListener('click', () => setLang('en'));
 document.getElementById('langJp').addEventListener('click', () => setLang('jp'));
+document.getElementById('langFr').addEventListener('click', () => setLang('fr'));
+
+const theme = new Audio('theme.mp3');
+theme.loop = true;
+let musicOn = false;
+document.getElementById('musicBtn').addEventListener('click', () => {
+  musicOn = !musicOn;
+  if (musicOn) { theme.play(); document.getElementById('musicBtn').textContent = '🔊 Music On'; }
+  else { theme.pause(); document.getElementById('musicBtn').textContent = '🔇 Music Off'; }
+});
 </script>
 </body>
 </html>
