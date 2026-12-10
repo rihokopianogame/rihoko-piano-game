@@ -1,16 +1,27 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Maps — The Rihoko Piano Game</title><style>
+<title>World Maps — The Rihoko Piano Game</title><style>
   * { box-sizing: border-box; }
   body { margin:0; font-family:'Segoe UI',system-ui,sans-serif; background:linear-gradient(160deg,#1a1a2e 0%,#2d1b4e 50%,#1a1a2e 100%); color:#fff8f0; min-height:100vh; display:flex; flex-direction:column; align-items:center; padding:14px 12px 30px; }
   h1 { color:#c8a2c8; font-size:1.7rem; margin:10px 0 4px; text-align:center; }
   .sub { opacity:.85; text-align:center; margin-bottom:14px; }
   a.btn { display:block; background:rgba(200,162,200,.15); border:1px solid rgba(200,162,200,.35); color:#fff8f0; text-decoration:none; padding:10px 18px; border-radius:18px; margin-top:16px; }
+  .places { display:grid; grid-template-columns:repeat(auto-fit,minmax(160px,1fr)); gap:12px; width:100%; max-width:680px; margin-top:8px; }
+  .place { background:rgba(255,255,255,.07); border:1px solid rgba(200,162,200,.3); border-radius:18px; padding:18px 10px 14px; text-align:center; }
+  .place .emoji { font-size:2rem; display:block; margin-bottom:8px; }
+  .place .name { font-weight:700; }
+  .place .tag { font-size:12px; opacity:.75; margin-top:4px; }
 </style></head>
 <body>
-<h1>🗺️ Maps</h1>
-<p class="sub">Rihoko’s House · Candy Town · White Snow Woods · Lilac Garden · Bubble Pond · Alto’s Castle</p>
-<p style="font-size:2.4rem;">💜</p>
-<p class="sub">Coming soon</p>
-<a class="btn" href="index.html">← Home</a>
+<h1>🗺️ World Maps</h1>
+<p class="sub">The lands of the Piano Kingdom</p>
+<div class="places">
+  <div class="place"><span class="emoji">🏠</span><div class="name">Rihoko’s House</div><div class="tag">Where your adventure starts</div></div>
+  <div class="place"><span class="emoji">🍬</span><div class="name">Candy Town</div><div class="tag">Tenor’s sweet town</div></div>
+  <div class="place"><span class="emoji">❄️</span><div class="name">White Snow Woods</div><div class="tag">Snow, skating and the twins</div></div>
+  <div class="place"><span class="emoji">💜</span><div class="name">Lilac Garden</div><div class="tag">Soprano’s garden of songs</div></div>
+  <div class="place"><span class="emoji">🫧</span><div class="name">Bubble Pond</div><div class="tag">Mezzo’s bubbly pond</div></div>
+  <div class="place"><span class="emoji">🏰</span><div class="name">Alto’s Castle</div><div class="tag">The final boss waits</div></div>
+</div>
+<a class="btn" href="index.html">← Rihoko’s House</a>
 </body></html>
