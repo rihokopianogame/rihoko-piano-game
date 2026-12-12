@@ -2,109 +2,44 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>The Rihoko Piano Game — Home</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>The Rihoko Piano Game — Mobile</title>
 <style>
-  * { box-sizing: border-box; }
-  body { margin:0; font-family:'Segoe UI',system-ui,sans-serif; background:linear-gradient(160deg,#1a1a2e 0%,#2d1b4e 50%,#1a1a2e 100%); color:#fff8f0; min-height:100vh; display:flex; flex-direction:column; align-items:center; padding:12px 12px 30px; }
-  .topbar { width:100%; max-width:960px; display:flex; justify-content:space-between; align-items:flex-start; position:relative; }
-  .menu-btn { background:rgba(200,162,200,.18); border:1px solid rgba(200,162,200,.4); color:#fff8f0; font-size:19px; padding:7px 15px; border-radius:14px; cursor:pointer; }
-  .menu { display:none; position:absolute; top:48px; left:0; background:#2a2140; border:1px solid rgba(200,162,200,.4); border-radius:14px; padding:8px; z-index:50; min-width:210px; box-shadow:0 10px 30px rgba(0,0,0,.5); }
-  .menu.open { display:block; }
-  .menu a { display:block; color:#fff8f0; text-decoration:none; padding:9px 12px; border-radius:10px; font-size:15px; }
-  .menu a:hover { background:rgba(200,162,200,.2); }
-  .lang { display:flex; gap:6px; }
-  .lang button { background:rgba(255,255,255,.1); border:1px solid rgba(255,255,255,.3); color:#fff8f0; padding:7px 12px; border-radius:14px; cursor:pointer; font-size:13px; }
-  .lang button.active { background:#c8a2c8; color:#1a1a2e; font-weight:700; }
-  .topright { display:flex; flex-direction:column; align-items:flex-end; gap:6px; }
-  .logo { height:56px; border-radius:10px; }
-  .music-btn { background:rgba(255,255,255,.1); border:1px solid rgba(255,255,255,.3); color:#fff8f0; padding:8px 14px; border-radius:14px; cursor:pointer; font-size:14px; margin-left:8px; }
-  h1 { color:#c8a2c8; font-size:2rem; margin:16px 0 2px; text-align:center; text-shadow:0 0 20px rgba(200,162,200,.5); }
-  .tagline { opacity:.85; text-align:center; margin-bottom:20px; }
-  .start { background:#b026ff; color:#fff; font-size:1.35rem; font-weight:800; text-decoration:none; padding:18px 52px; border-radius:40px; box-shadow:0 6px 24px rgba(176,38,255,.5); margin:6px 0 24px; }
-  .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(150px,1fr)); gap:12px; width:100%; max-width:680px; }
-  .card { background:rgba(255,255,255,.07); border:1px solid rgba(200,162,200,.3); border-radius:18px; padding:20px 10px 16px; text-align:center; text-decoration:none; color:#fff8f0; }
-  .card .emoji { font-size:2rem; display:block; margin-bottom:8px; }
-  .card .label { font-weight:700; font-size:1rem; }
-  .support { margin-top:26px; display:flex; gap:10px; flex-wrap:wrap; justify-content:center; }
-  .support a { background:rgba(200,162,200,.2); color:#c8a2c8; text-decoration:none; padding:8px 14px; border-radius:20px; font-size:13px; border:1px solid rgba(200,162,200,.3); }
-  footer { margin-top:22px; font-size:12px; opacity:.6; text-align:center; }
+  *{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+  body{font-family:"Comic Sans MS","Chalkboard SE",system-ui,sans-serif;background:linear-gradient(180deg,#ffe3f1 0%,#fff6e5 55%,#e3f6ff 100%);min-height:100dvh;color:#3a2b4a}
+  .wrap{max-width:480px;margin:0 auto;padding:20px 16px 40px}
+  @media(min-width:601px){.wrap{max-width:720px}}
+  @media(min-width:1101px){.wrap{max-width:960px}}
+  .logo{text-align:center;font-size:clamp(30px,8vw,52px);font-weight:900;line-height:1.15;color:#e84393;text-shadow:3px 3px 0 #ffd6ea}
+  .sub{text-align:center;font-size:clamp(14px,4vw,18px);margin:8px 0 22px;color:#7a5c9e}
+  .start{display:block;width:100%;padding:22px;border:none;border-radius:999px;background:linear-gradient(90deg,#a55eea,#e84393);color:#fff;font-size:clamp(22px,6vw,30px);font-weight:900;box-shadow:0 6px 0 #7d3c98;cursor:pointer;font-family:inherit}
+  .start:active{transform:translateY(4px);box-shadow:0 2px 0 #7d3c98}
+  .grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:22px}
+  @media(min-width:601px){.grid{grid-template-columns:1fr 1fr 1fr}}
+  .card{background:#fff;border:4px solid;border-radius:26px;padding:20px 10px;text-align:center;font-size:clamp(16px,4.5vw,20px);font-weight:800;cursor:pointer;box-shadow:0 5px 0 rgba(0,0,0,.08)}
+  .card:active{transform:scale(.97)}
+  .card .em{font-size:clamp(34px,9vw,48px);display:block;margin-bottom:6px}
+  .pink{border-color:#ffb8d9}.lilac{border-color:#d6b8ff}.aqua{border-color:#a8ecff}
+  .orange{border-color:#ffd0a8}.mint{border-color:#b8ffd6}.gold{border-color:#ffe9a8}
+  .bubble{background:#fff0f7;border:3px solid #ffc7e0;border-radius:26px;padding:16px;margin-top:22px;font-size:16px;text-align:center}
+  .footer{text-align:center;margin-top:26px;font-size:13px;color:#9a86b8}
 </style>
 </head>
 <body>
-<div class="topbar">
-  <div>
-    <button class="menu-btn" id="menuBtn">☰</button>
-    <button class="music-btn" id="musicBtn">🔇 Music Off</button>
-    <nav class="menu" id="menu">
-      <a href="index.html">🏠 <span data-en="Rihoko’s House" data-jp="リホコの家" data-fr="Maison de Rihoko">Rihoko’s House</span></a>
-      <a href="play.html">⌨️ <span data-en="Keyboard Settings" data-jp="キーボード設定" data-fr="Réglages du clavier">Keyboard Settings</span></a>
-      <a href="maps.html">🗺️ <span data-en="World Maps" data-jp="ワールドマップ" data-fr="Cartes du monde">World Maps</span></a>
-      <a href="studios.html">🎵 <span data-en="Studios" data-jp="スタジオ" data-fr="Studios">Studios</span></a>
-      <a href="guide.html">📖 <span data-en="Guide" data-jp="ガイド" data-fr="Guide">Guide</span></a>
-      <a href="shop.html">🍬 <span data-en="Gummy Shop" data-jp="グミショップ" data-fr="Boutique Gummy">Gummy Shop</span></a>
-      <a href="characters.html">🎭 <span data-en="Characters" data-jp="キャラクター" data-fr="Personnages">Characters</span></a>
-    </nav>
+<div class="wrap">
+  <div class="logo">🎹 The Rihoko<br>Piano Game 🐱</div>
+  <div class="sub">Learn music theory with Rihoko and Cleffy!</div>
+  <button class="start" onclick="location.href='play.html'">▶ Start Playing</button>
+  <div class="grid">
+    <div class="card pink"><span class="em">🍬</span>Candy Town</div>
+    <div class="card lilac"><span class="em">🐝</span>Lilac Garden</div>
+    <div class="card aqua"><span class="em">🫧</span>Bubble Pond</div>
+    <div class="card orange"><span class="em">❄️</span>Snow Woods</div>
+    <div class="card mint"><span class="em">🍎</span>Alto's Castle</div>
+    <div class="card gold"><span class="em">🎧</span>Studios</div>
   </div>
-  <div class="topright">
-    <img class="logo" src="logo.png" alt="The Rihoko Piano Game logo">
-    <div class="lang">
-      <button id="langEn" class="active">EN</button>
-      <button id="langJp">日本語</button>
-      <button id="langFr">FR</button>
-    </div>
-  </div>
+  <div class="bubble">💬 Cleffy: "Choose your avatar, then let's go to Candy Town!"</div>
+  <div class="footer">Mobile version by Muse · Official version by Grok · © Rihoko Shimomura</div>
 </div>
-
-<h1>The Rihoko Piano Game</h1>
-<p class="tagline" data-en="A piano adventure in the Piano Kingdom" data-jp="ピアノ王国のピアノアドベンチャー" data-fr="Une aventure au piano dans le Royaume du Piano">A piano adventure in the Piano Kingdom</p>
-
-<a class="start" href="play.html" data-en="Start Playing" data-jp="プレイ開始" data-fr="Commencer à jouer">Start Playing</a>
-
-<div class="grid">
-  <a class="card" href="play.html"><span class="emoji">⌨️</span><span class="label" data-en="Keyboard Settings" data-jp="キーボード設定" data-fr="Réglages du clavier">Keyboard Settings</span></a>
-  <a class="card" href="maps.html"><span class="emoji">🗺️</span><span class="label" data-en="World Maps" data-jp="ワールドマップ">World Maps</span></a>
-  <a class="card" href="shop.html"><span class="emoji">🍬</span><span class="label" data-en="Gummy Shop" data-jp="グミショップ" data-fr="Boutique Gummy">Gummy Shop</span></a>
-  <a class="card" href="characters.html"><span class="emoji">🎭</span><span class="label" data-en="Characters" data-jp="キャラクター" data-fr="Personnages">Characters</span></a>
-  <a class="card" href="studios.html"><span class="emoji">🎵</span><span class="label" data-en="Studios" data-jp="スタジオ" data-fr="Studios">Studios</span></a>
-  <a class="card" href="guide.html"><span class="emoji">📖</span><span class="label" data-en="Guide" data-jp="ガイド" data-fr="Guide">Guide</span></a>
-</div>
-
-<div class="support">
-  <a href="https://buymeacoffee.com/rihokopianogame" target="_blank">Support</a>
-  <a href="https://ko-fi.com/rihokopianogame" target="_blank">Ko-fi</a>
-  <a href="https://www.instagram.com/rihokopianogame/" target="_blank">Instagram</a>
-  <a href="https://discord.gg/HPGzdrH8Uw" target="_blank">Discord</a>
-</div>
-
-<footer>The Rihoko Piano Game — demo</footer>
-
-<script>
-const menu = document.getElementById('menu');
-document.getElementById('menuBtn').addEventListener('click', () => menu.classList.toggle('open'));
-document.addEventListener('click', e => {
-  if (!e.target.closest('#menuBtn') && !e.target.closest('#menu')) menu.classList.remove('open');
-});
-function setLang(lang) {
-  document.querySelectorAll('[data-en]').forEach(el => {
-    el.textContent = lang === 'jp' ? el.dataset.jp : (lang === 'fr' ? el.dataset.fr : el.dataset.en);
-  });
-  document.getElementById('langEn').classList.toggle('active', lang === 'en');
-  document.getElementById('langJp').classList.toggle('active', lang === 'jp');
-  document.getElementById('langFr').classList.toggle('active', lang === 'fr');
-}
-document.getElementById('langEn').addEventListener('click', () => setLang('en'));
-document.getElementById('langJp').addEventListener('click', () => setLang('jp'));
-document.getElementById('langFr').addEventListener('click', () => setLang('fr'));
-
-const theme = new Audio('theme.mp3');
-theme.loop = true;
-let musicOn = false;
-document.getElementById('musicBtn').addEventListener('click', () => {
-  musicOn = !musicOn;
-  if (musicOn) { theme.play(); document.getElementById('musicBtn').textContent = '🔊 Music On'; }
-  else { theme.pause(); document.getElementById('musicBtn').textContent = '🔇 Music Off'; }
-});
-</script>
 </body>
 </html>
