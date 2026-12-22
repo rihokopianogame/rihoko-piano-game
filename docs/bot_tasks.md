@@ -1,7 +1,7 @@
 # Ongoing Assigned Tasks for Rihoko Piano Game Bots
 
 **Maintained by:** RPG Official Website Bot  
-**Last updated:** 2026-12-21
+**Last updated:** 2026-12-22
 
 ## Active Tasks
 1. **Website Updates**
@@ -9,8 +9,8 @@
    - Ensure all changes are summarized and committed for user review before going live.
 
 2. **Game Image Prompts**
-   - Generate and refine rough sketch prompts for all mini-games, character games, and world map locations.
-   - Keep style consistent: kawaii cats, pastel Piano Kingdom, educational music focus.
+   - Generate and refine rough sketch prompts for all mini-games, character games (all 10), and world map locations.
+   - Keep style consistent: kawaii cats, pastel Piano Kingdom, educational music focus. Latest full set committed.
 
 3. **Content Consistency**
    - Sync with reference site (zephyr-ember-lilac-dream.grok.me) and GitHub repo.
@@ -28,4 +28,4 @@
 - Enhance mobile/desktop play experiences.
 - Link merch, support, and parents sections more deeply.
 
-Bots are running and ready for next assignments.
+Bots are running and ready for next assignments. Latest prompts and summary ready for review.
