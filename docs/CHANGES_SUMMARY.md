@@ -1,38 +1,39 @@
 # Summarized Changes for Rihoko Piano Game Official Website
-**Date:** 2026-12-22  
+**Date:** 2026-12-23  
 **Bot:** RPG Official Website Bot  
 **Status:** Prepared for review — not yet live. Please check everything before deployment.
 
 ## Overview
-Continued updates by the RPG official website bot. Focus on complete rough sketch prompts for all 10 character games + core mini-games, alignment with reference site https://zephyr-ember-lilac-dream.grok.me, and RPG progression on clover-light-apex-craft.grok.me. All prepared in GitHub for your inspection.
+Bots remain active and performing assigned tasks for The Rihoko Piano Game. Confirmed complete set of rough sketch prompts for all games. Continued alignment with reference site https://zephyr-ember-lilac-dream.grok.me and RPG structure on clover-light-apex-craft.grok.me. All updates staged in GitHub for your inspection prior to any live changes.
 
-## Key Changes Proposed
-1. **Games Section Enhancements**
-   - Expanded rough sketch prompts covering:
+## Key Changes / Confirmations
+1. **Bots Running**
+   - RPG official website bot is in charge of official website updates.
+   - Ongoing tasks: website content improvements, game image prompt maintenance, content consistency, and review process.
+   - Reference site used for consistency.
+
+2. **Game Image Prompts**
+   - Full rough sketch prompts maintained in docs/game_image_prompts.md covering:
      - Core mini-games: White Piano!, Rhythm, Notes, Keys, Echo.
      - All 10 character games: Rihoko (Piano Melody), Cleffy (Intervals), Soprano (Singing Notes), Tenor (Chord Builder), Treble (Beat Count), Bass (Low Notes), Mezzo (Harp Echo), Baritone (Scale Climb), Alto (Boss Chords), Black Cat Babies (Xylophone Match).
-   - Style: consistent kawaii cats, pastel Piano Kingdom, educational music focus, rough sketch feel.
+     - World map lands: Candy Town, White Snow Woods, Lilac Garden, Bubble Pond, Alto’s Castle.
+   - Style: kawaii cats, pastel Piano Kingdom, educational music focus, rough sketch / hand-drawn feel. Suitable for children's game with gentle encouragement.
 
-2. **Content Additions & Consistency**
-   - Linked games to world map progression (collect 4 clef keys from Candy Town, White Snow Woods, Lilac Garden, Bubble Pond to open Alto’s Castle, then unlock Studios).
-   - Navigation sections (Games, Kids, Adults, Online, Merch, Support, Links, Sheet music, Design Journey, Parents) ready for deeper content once approved.
-   - Christmas theme maintained (Merry Christmas to you and me).
+3. **Website Preparation**
+   - Official site (clover-light-apex-craft.grok.me) structure supported: Games, Kids, Adults, Online, Merch, Support, Links, Sheet music, Design Journey, Parents.
+   - RPG progression preserved: collect 4 clef keys to open Alto’s Castle and unlock Studios.
+   - Christmas theme and Rihoko Shimomura presence maintained.
+   - No live changes applied yet — all pending your review.
 
-3. **Image Prompt Integration**
-   - Full prompts now in docs/game_image_prompts.md for generating game images. Ready for review and potential image generation.
-
-4. **Bot Tasks Maintained**
-   - Ongoing: Monitor official site, generate/refine prompts, ensure consistency with reference and GitHub, prepare all for user check before live.
-
-## Files Updated
-- `docs/game_image_prompts.md`: Expanded to all 10 characters + core games.
-- `docs/CHANGES_SUMMARY.md`: This file (updated).
-- `docs/bot_tasks.md`: Tasks confirmed active.
+4. **Files Updated Today**
+   - docs/bot_tasks.md: Refreshed with current date and status confirmation.
+   - docs/CHANGES_SUMMARY.md: This file.
+   - docs/game_image_prompts.md: Remains current with complete prompt set.
 
 ## Next Steps (for user review)
-- Review the updated prompts and proposed structure.
-- Approve for live deployment on clover-light-apex-craft.grok.me (or remix the Grok app).
-- Generate images from approved prompts if desired.
-- Confirm bots continue assigned tasks.
+- Review the prompts in docs/game_image_prompts.md and overall structure.
+- Approve specific updates for live deployment on clover-light-apex-craft.grok.me (via Grok app remix if needed).
+- Optionally generate images from the rough sketch prompts.
+- Provide feedback or new assignments for the bots.
 
-**Nothing is live yet.** All changes are in the repository for your inspection. RPG official website bot remains in charge of preparing updates.
+**Nothing is live yet.** All changes are in the repository for your inspection. RPG official website bot continues managing preparations and awaits your check before going live.
