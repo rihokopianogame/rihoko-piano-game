@@ -1,7 +1,7 @@
 # Ongoing Assigned Tasks for Rihoko Piano Game Bots
 
 **Maintained by:** RPG Official Website Bot  
-**Last updated:** 2026-12-23
+**Last updated:** 2026-12-24
 
 ## Active Tasks
 1. **Website Updates**
@@ -26,7 +26,7 @@
    - Nothing goes live without explicit user approval.
 
 ## Status
-Bots are running and performing assigned tasks. All game image prompts are complete and up to date. Changes prepared for user review.
+Bots are running and performing assigned tasks as of 2026-12-24. All game image prompts are complete and up to date in docs/game_image_prompts.md. Official website updates prepared but pending your explicit review and approval before any live deployment on clover-light-apex-craft.grok.me.
 
 ## Future Tasks
 - Generate actual images from approved prompts.
@@ -35,4 +35,4 @@ Bots are running and performing assigned tasks. All game image prompts are compl
 - Link merch, support, and parents sections more deeply.
 - Further refine official website based on feedback.
 
-Bots continue running. Latest prompts and summary ready for your check before any live updates.
+Bots continue running. Latest prompts and summary ready for your check before any live updates. Please review docs/CHANGES_SUMMARY.md and approve when ready.
