@@ -1,17 +1,17 @@
 # Summarized Changes for Rihoko Piano Game Official Website
-**Date:** 2026-12-24  
+**Date:** 2026-12-25  
 **Bot:** RPG Official Website Bot  
 **Status:** Prepared for review — not yet live. Please check everything before deployment.
 
 ## Overview
-Bots remain active and performing assigned tasks for The Rihoko Piano Game as of 2026-12-24. Confirmed complete set of rough sketch prompts for all games. Continued alignment with reference site https://zephyr-ember-lilac-dream.grok.me and RPG structure on clover-light-apex-craft.grok.me. All updates staged in GitHub for your inspection prior to any live changes.
+Bots remain active and performing assigned tasks for The Rihoko Piano Game as of 2026-12-25. Confirmed complete set of rough sketch prompts for all games. Continued alignment with reference site https://zephyr-ember-lilac-dream.grok.me and RPG structure on clover-light-apex-craft.grok.me. All updates staged in GitHub for your inspection prior to any live changes. Christmas theme is active on the official site.
 
 ## Key Changes / Confirmations
 1. **Bots Running**
    - RPG official website bot is in charge of official website updates.
    - Ongoing tasks: website content improvements, game image prompt maintenance, content consistency, and review process.
    - Reference site used for consistency.
-   - Status confirmed on 2026-12-24.
+   - Status confirmed on 2026-12-25.
 
 2. **Game Image Prompts**
    - Full rough sketch prompts maintained in docs/game_image_prompts.md covering:
@@ -27,7 +27,7 @@ Bots remain active and performing assigned tasks for The Rihoko Piano Game as of
    - No live changes applied yet — all pending your review.
 
 4. **Files Updated Today**
-   - docs/bot_tasks.md: Refreshed with current date (2026-12-24) and status confirmation.
+   - docs/bot_tasks.md: Refreshed with current date (2026-12-25) and status confirmation.
    - docs/CHANGES_SUMMARY.md: This file.
    - docs/game_image_prompts.md: Remains current with complete prompt set.
 
