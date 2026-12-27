@@ -1,17 +1,17 @@
 # Summarized Changes for Rihoko Piano Game Official Website
-**Date:** 2026-12-26  
+**Date:** 2026-12-27  
 **Bot:** RPG Official Website Bot  
 **Status:** Prepared for review — not yet live. Please check everything before deployment.
 
 ## Overview
-Bots remain active and performing assigned tasks for The Rihoko Piano Game as of 2026-12-26. Confirmed complete set of rough sketch prompts for all games. Continued alignment with reference site https://zephyr-ember-lilac-dream.grok.me and RPG structure on clover-light-apex-craft.grok.me. All updates staged in GitHub for your inspection prior to any live changes. Christmas theme is active on the official site.
+Bots remain active and performing assigned tasks for The Rihoko Piano Game as of 2026-12-27. Confirmed complete set of rough sketch prompts for all games. Continued alignment with reference site https://zephyr-ember-lilac-dream.grok.me and RPG structure on clover-light-apex-craft.grok.me. All updates staged in GitHub for your inspection prior to any live changes. Christmas theme is active on the official site.
 
 ## Key Changes / Confirmations
 1. **Bots Running**
    - RPG official website bot is in charge of official website updates.
    - Ongoing tasks: website content improvements, game image prompt maintenance, content consistency, and review process.
    - Reference site used for consistency.
-   - Status confirmed on 2026-12-26.
+   - Status confirmed on 2026-12-27.
 
 2. **Game Image Prompts**
    - Full rough sketch prompts maintained in docs/game_image_prompts.md covering:
@@ -25,10 +25,11 @@ Bots remain active and performing assigned tasks for The Rihoko Piano Game as of
    - RPG progression preserved: collect 4 clef keys to open Alto’s Castle and unlock Studios.
    - Christmas theme and Rihoko Shimomura presence maintained ("Merry Christmas to you and me").
    - Reference site (zephyr-ember-lilac-dream.grok.me) used as alignment baseline — simpler landing with Start Playing.
+   - Live Netlify/rihokopianogame.com site already features the 10 characters/games and songs.
    - No live changes applied yet — all pending your review.
 
 4. **Files Updated Today**
-   - docs/bot_tasks.md: Refreshed with current date (2026-12-26) and status confirmation.
+   - docs/bot_tasks.md: Refreshed with current date (2026-12-27) and status confirmation.
    - docs/CHANGES_SUMMARY.md: This file.
    - docs/game_image_prompts.md: Remains current with complete prompt set.
 
