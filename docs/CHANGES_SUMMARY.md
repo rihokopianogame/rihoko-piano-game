@@ -1,17 +1,17 @@
 # Summarized Changes for Rihoko Piano Game Official Website
-**Date:** 2026-12-27  
+**Date:** 2026-12-28  
 **Bot:** RPG Official Website Bot  
 **Status:** Prepared for review — not yet live. Please check everything before deployment.
 
 ## Overview
-Bots remain active and performing assigned tasks for The Rihoko Piano Game as of 2026-12-27. Confirmed complete set of rough sketch prompts for all games. Continued alignment with reference site https://zephyr-ember-lilac-dream.grok.me and RPG structure on clover-light-apex-craft.grok.me. All updates staged in GitHub for your inspection prior to any live changes. Christmas theme is active on the official site.
+Bots remain active and performing assigned tasks for The Rihoko Piano Game as of 2026-12-28. Confirmed complete set of rough sketch prompts for all games. Continued alignment with reference site https://zephyr-ember-lilac-dream.grok.me and RPG structure on clover-light-apex-craft.grok.me. All updates staged in GitHub for your inspection prior to any live changes. Christmas theme is active on the official site. Characters page enhanced.
 
 ## Key Changes / Confirmations
 1. **Bots Running**
    - RPG official website bot is in charge of official website updates.
    - Ongoing tasks: website content improvements, game image prompt maintenance, content consistency, and review process.
    - Reference site used for consistency.
-   - Status confirmed on 2026-12-27.
+   - Status confirmed on 2026-12-28.
 
 2. **Game Image Prompts**
    - Full rough sketch prompts maintained in docs/game_image_prompts.md covering:
@@ -26,16 +26,19 @@ Bots remain active and performing assigned tasks for The Rihoko Piano Game as of
    - Christmas theme and Rihoko Shimomura presence maintained ("Merry Christmas to you and me").
    - Reference site (zephyr-ember-lilac-dream.grok.me) used as alignment baseline — simpler landing with Start Playing.
    - Live Netlify/rihokopianogame.com site already features the 10 characters/games and songs.
+   - Characters.html updated with full character list and game associations for review.
    - No live changes applied yet — all pending your review.
 
 4. **Files Updated Today**
-   - docs/bot_tasks.md: Refreshed with current date (2026-12-27) and status confirmation.
+   - docs/bot_tasks.md: Refreshed with current date (2026-12-28) and status confirmation.
    - docs/CHANGES_SUMMARY.md: This file.
+   - characters.html: Enhanced with 10 character details (pending live).
    - docs/game_image_prompts.md: Remains current with complete prompt set.
 
 ## Next Steps (for user review)
 - Review the prompts in docs/game_image_prompts.md and overall structure.
-- Approve specific updates for live deployment on clover-light-apex-craft.grok.me (via Grok app remix if needed).
+- Review updated characters.html.
+- Approve specific updates for live deployment on clover-light-apex-craft.grok.me (via Grok app remix if needed) or Netlify.
 - Optionally generate images from the rough sketch prompts.
 - Provide feedback or new assignments for the bots.
 
