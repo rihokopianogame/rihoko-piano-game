@@ -21,11 +21,26 @@
   h1 { color:#c8a2c8; font-size:1.7rem; margin:10px 0 4px; text-align:center; }
   .sub { opacity:.85; text-align:center; margin-bottom:14px; }
   a.btn { display:block; background:rgba(200,162,200,.15); border:1px solid rgba(200,162,200,.35); color:#fff8f0; text-decoration:none; padding:10px 18px; border-radius:18px; margin-top:16px; }
+  .cards { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:12px; width:100%; max-width:900px; margin-top:10px; }
+  .card { background:rgba(255,255,255,.07); border:1px solid rgba(200,162,200,.3); border-radius:18px; padding:16px; text-align:left; }
+  .card h3 { margin:0 0 6px; color:#c8a2c8; }
+  .card p { margin:4px 0; font-size:0.95rem; opacity:0.9; }
 </style></head>
 <body>
 <h1>🎭 Characters</h1>
-<p class="sub">Rihoko · Cleffy · Alto · and the cats of the Piano Kingdom</p>
-<p style="font-size:2.4rem;">💜</p>
-<p class="sub">Coming soon</p>
+<p class="sub">10 teachers of the Piano Kingdom — each with their own game</p>
+<div class="cards">
+  <div class="card"><h3>1. Rihoko</h3><p>Grand piano · Piano Melody</p><p>Plays all the pianos. Tap keys in melody order.</p></div>
+  <div class="card"><h3>2. Cleffy</h3><p>Toy piano · Intervals</p><p>Small gray cat with clef. Learn note distances.</p></div>
+  <div class="card"><h3>3. Soprano</h3><p>Voice · Singing Notes</p><p>Graceful singer. Match and sing the notes.</p></div>
+  <div class="card"><h3>4. Tenor</h3><p>Acoustic guitar · Chord Builder</p><p>Build chords on guitar.</p></div>
+  <div class="card"><h3>5. Treble</h3><p>Drums · Beat Count</p><p>Energetic drummer. Count and play the beats.</p></div>
+  <div class="card"><h3>6. Bass</h3><p>Bass only · Low Notes</p><p>Deep low notes on bass.</p></div>
+  <div class="card"><h3>7. Mezzo</h3><p>Harp · Harp Echo</p><p>Aqua cat with harp. Echo the sounds.</p></div>
+  <div class="card"><h3>8. Baritone</h3><p>Wind · Scale Climb</p><p>Climb the scale like stairs.</p></div>
+  <div class="card"><h3>9. Alto</h3><p>Apple organ · Boss Chords</p><p>Regal boss. Defeat with chords.</p></div>
+  <div class="card"><h3>10. Black Cat Babies</h3><p>Bells · Xylophone Match</p><p>Cute babies matching notes on xylophone.</p></div>
+</div>
+<p class="sub" style="margin-top:20px;">Rough sketch image prompts available in docs/game_image_prompts.md</p>
 <a class="btn" href="index.html">← Home</a>
 </body></html>
