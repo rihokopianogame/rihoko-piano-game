@@ -1,7 +1,7 @@
 # Ongoing Assigned Tasks for Rihoko Piano Game Bots
 
 **Maintained by:** RPG Official Website Bot  
-**Last updated:** 2026-12-31
+**Last updated:** 2027-01-02
 
 ## Active Tasks
 1. **Website Updates**
@@ -28,7 +28,7 @@
    - Nothing goes live without explicit user approval.
 
 ## Status
-Bots are running and performing assigned tasks as of 2026-12-31. All game image prompts are complete and up to date in docs/game_image_prompts.md. Official website updates prepared but pending your explicit review and approval before any live deployment on clover-light-apex-craft.grok.me. Characters page enhanced with full list for review. Reference site aligned. Current clover-light-apex-craft.grok.me is a simple welcome landing; full mobile experience lives on the Netlify site (rihoko-piano-game.netlify.app) and rihokopianogame.com.
+Bots are running and performing assigned tasks as of 2027-01-02. All game image prompts are complete and up to date in docs/game_image_prompts.md. Official website updates prepared but pending your explicit review and approval before any live deployment on clover-light-apex-craft.grok.me. Characters page enhanced with full list for review. Reference site aligned. Current clover-light-apex-craft.grok.me is a simple welcome landing with rainbow key story; full mobile experience lives on the Netlify site (rihoko-piano-game.netlify.app) and rihokopianogame.com.
 
 ## Future Tasks
 - Generate actual images from approved prompts.
